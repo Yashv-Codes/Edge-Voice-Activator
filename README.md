@@ -27,9 +27,6 @@ It combines machine learning, systems integration, and desktop UI into a single 
 - **Platform:** macOS (native `say` TTS)
 - **Editor & VCS:** VS Code, Git & GitHub
 
-### ⚡ Running the Project
-1. Start the Java server & dashboard:
-   ```bash
-   mvn exec:java
+### ⚡ Run
+`mvn exec:java` (Java server) + `python edge_activator.py` (Python wake-word listener, inside `venv`).
 
-   
