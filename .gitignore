@@ -1,0 +1,17 @@
+# Python virtual environment & cache
+venv/
+__pycache__/
+*.pyc
+
+# Java / Maven build output
+target/
+.cp.txt
+.vscode/
+
+# macOS system files
+.DS_Store
+
+# Large datasets (uncomment if you don't want to upload audio clips)
+# dataset/
+# model-en/
+
